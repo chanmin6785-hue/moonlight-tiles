@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09182e">
+<title>달빛 타일 클럽</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="app">
+  <header>
+    <h1><span id="logo"></span>달빛 타일 클럽</h1>
+    <div class="match"><div id="round"></div><button id="moon" data-action="moon"></button></div>
+    <nav>
+      <button class="tool" data-action="rules" aria-label="게임 방법" title="게임 방법"><span data-icon="book"></span><span>게임 방법</span></button>
+      <button class="tool" data-action="party" id="party" title="멀티플레이" aria-label="멀티플레이"><span data-icon="friends"></span><span>같이 하기</span></button>
+      <button id="sound" class="tool" data-action="sound"></button>
+      <button class="tool" data-action="settings" title="설정" aria-label="설정"><span data-icon="gear"></span></button>
+    </nav>
+  </header>
+  <main>
+    <div id="rim"><div id="felt"><div id="imprint"></div></div></div>
+    <div class="seat west" id="seat1"></div>
+    <div class="seat north" id="seat2"></div>
+    <div class="seat north" id="seat3"></div>
+    <div class="seat east" id="seat4"></div>
+    <div id="center" aria-live="polite"></div>
+    <div id="message" role="status"></div>
+    <div id="rail"><div id="rack" aria-label="내 타일"></div><div class="wood"></div></div>
+  </main>
+  <footer>
+    <div class="seat south" id="seat0"></div>
+    <div id="actions">
+      <button class="action" id="hint" title="추천 조합 선택 (H)" data-action="hint"><span data-icon="hint"></span>힌트</button>
+      <button class="action" id="pass" title="이번 차례 패스 (P)" data-action="pass"><span data-icon="pass"></span>패스</button>
+      <button class="action primary" id="play" title="선택한 타일 내기" data-action="play"><span data-icon="up"></span>내기</button>
+    </div>
+    <div class="aux">
+      <button class="tool" id="sort" data-action="sort"></button>
+      <button class="tool" data-action="history" aria-label="대국 기록" title="대국 기록"><span data-icon="history"></span><span>기록</span></button>
+    </div>
+  </footer>
+</div>
+<dialog id="modal" aria-labelledby="title"></dialog>
+<div id="toast" role="status"></div>
+<script>
+/*ENGINE*/
+/*ART*/
+/*PARTY*/
+/*UI*/
+</script>
+</body>
+</html>

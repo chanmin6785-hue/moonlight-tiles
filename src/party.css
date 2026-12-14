@@ -1,0 +1,129 @@
+[hidden]{display:none!important}
+#party{color:#ffe4a1;border-color:#f3c47488;background:linear-gradient(#7d614734,#422d2622)}
+nav{gap:8px}
+.nw{left:36%}.ne{left:64%}
+#app[data-count="5"] .north .backs{--bw:min(2.09vw,3.58vh)}
+#app[data-count="5"] .nw .tag{left:auto;right:104%}
+#app .badge b span{display:block;overflow:hidden;text-overflow:ellipsis;max-width:6em;white-space:nowrap}
+#app .badge b{gap:.3em}
+#app .west .badge,#app .east .badge{padding-inline:.7em}
+#app[data-count] #rail{width:calc(var(--tile)*13.7)}
+#app[data-count="4"] #rail{width:calc(var(--tile)*14.8)}
+#app[data-count="4"]{--tile:min(6.05vw,9.88vh,102px)}
+#app[data-count="4"] .backs{--bw:clamp(16px,min(2.12vw,3.4vh),40px)}
+#app[data-count="4"] .back+.back{margin-left:calc(var(--bw)*-.33)}
+#rack .private{background:linear-gradient(145deg,#345779,#122542);color:var(--gold);box-shadow:inset 0 0 0 .025em #fed791,inset 0 0 0 .075em #142949,inset 0 0 0 .09em #ffe4a158,0 .075em #85613b,0 .1em .08em #0007}
+.private .icon{width:.48em;height:.48em}
+#modal h3{font-size:23px;color:var(--gold);margin:6px}
+#modal .textField{display:flex;align-items:center;justify-content:space-between;font-size:15px;gap:8px;margin:10px 0}
+#modal input{display:block;min-width:0;max-width:65%;border-radius:10px;padding:10px 13px;border:1px solid #658293;color:#fff1cf;background:#0b2032;font:600 16px/1.4 "Segoe UI","Malgun Gothic",sans-serif;user-select:text;-webkit-user-select:text}
+#modal input:focus{outline:2px solid #f7db99}
+#modal input::placeholder{font-size:14px;letter-spacing:0;color:#9db3c2}
+#modal .codeRow,#modal .invLink{display:flex;gap:10px;align-items:center}
+#modal .codeRow input{letter-spacing:.24em;flex:1;text-align:center;text-transform:uppercase;height:45px}
+#modal .codeRow .action{flex:0 0 34%;margin:0 0 4px}
+#modal .sep{display:flex;gap:12px;align-items:center;color:#acc1ca;font-size:13px;margin:20px auto 12px}
+.sep:before,.sep:after{content:"";height:1px;background:#a7ced428;flex:1}
+#modal .localBtn{display:flex;align-items:center;gap:8px;width:100%;margin-top:23px;border-block:1px solid #a7ced428;padding:14px 0;font-size:15px;color:#ffe0a3}
+.localBtn span{margin-left:auto;font-size:13px;color:#d0e6e5}
+#modal .lanHelp{margin:18px 0 12px}
+#modal .lanHelp p{font-size:14px}
+#modal .roomhead{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#091d2d88;border-radius:15px;padding:12px 17px;border:1px solid #6c969b66}
+.roomhead span{font-size:13px;color:#bdd2d8}
+.roomhead strong{display:block;font:800 32px/1.5 "Segoe UI",sans-serif;letter-spacing:.12em;color:#ffdc85}
+.roomhead img{border-radius:8px}
+.roomhead small{color:#daecf0;font-size:13px}
+#modal .inviteNote{font-size:13px;margin:10px 0 6px}
+#modal .invLink input{max-width:none;flex:1;padding:7px 9px;color:#b9e4eb;font-size:14px}
+#modal .invLink button{padding:.3em 1.1em;border:1px solid #a9d9f73d;border-radius:8px;background:#42628282}
+#modal .otherIp{font-size:12px;color:#accedf;margin-top:5px}
+.roster{margin-top:13px}
+.rowPlayer{display:flex;align-items:center;gap:10px;padding:3px;border-bottom:1px solid #a5ced626;font-size:15px}
+.rowPlayer em{font-style:normal;font-size:12px;color:#ffc874;margin-left:3px}
+.rowPlayer .portrait{width:38px;height:38px}
+.rowPlayer span{margin-left:auto;font-size:13px;color:#9ddfd2}
+#modal .waitLabel{display:flex;align-items:center;flex:1.4;color:#d4e6e5;font-size:13px;justify-content:center}
+#modal .group>.action{padding-inline:5px}
+#modal .group>.primary:disabled{font-size:14px;opacity:.56}
+#modal .handoff{text-align:center;padding-block:8px}
+.handoff .portrait{margin:auto;width:115px;height:115px}
+#modal[data-screen="curtain"]::backdrop{background:#08192efc}
+#toast{position:fixed;bottom:7vh;left:50%;translate:-50% 0;display:none;background:#fce6b1;color:#311d17;font-size:14px;line-height:1.6;padding:12px 18px;border-radius:14px;box-shadow:0 4px 20px #0006;z-index:8;text-align:center;min-width:240px;max-width:88%;pointer-events:none}
+#modal #toast{position:sticky;display:none;left:0;bottom:5px;translate:0 0;margin:10px auto}
+#toast.show,#modal #toast.show{display:block}
+@media(max-width:1160px){
+ nav .tool:first-child span+span,#party span+span{display:none}
+ #party,nav .tool:first-child{padding:0;aspect-ratio:1;font-size:16px}
+}
+@media(max-width:1030px){
+ #app[data-count="5"],#app[data-count="3"]{--tile:min(6.75vw,9.8vh)}
+ .north .badge{padding-right:.77em}
+ #app .badge b span{max-width:5em}
+ #app[data-count="4"] .backs{--bw:min(2.05vw,3.2vh)}
+}
+@media(max-width:831px){
+ #party,#sound,nav .tool:first-child,nav .tool[aria-label="설정"]{font-size:14px;height:34px}
+ nav{gap:5px}
+ .nw{left:35%}.ne{left:65%}
+ #app .badge b span{max-width:4.9em}
+ #app .north .tag{font-size:11px}
+}
+@media(max-width:720px) and (min-height:571px), (max-width:599px){
+ #app[data-count="3"],#app[data-count="5"]{--tile:min(13.6vw,8.35dvh)}
+ #app[data-count="4"]{--tile:min(11.8vw,8.35dvh)}
+ #app[data-count] #rail{top:80.9%;width:calc(var(--tile)*6.89)}
+ #app[data-count="4"] #rail{width:calc(var(--tile)*7.95)}
+ #app[data-count] #rail:not(:has(.card:nth-child(7))){top:84.6%}
+ #app[data-count="4"] #rail:not(:has(.card:nth-child(8))){top:84.6%}
+ #app[data-count] #rack{max-width:calc(var(--tile)*6.52)}
+ #app[data-count="4"] #rack{max-width:calc(var(--tile)*7.65)}
+ #rack:has(.card:nth-child(6)):not(:has(.card:nth-child(7))):before,#app[data-count="4"] #rack:not(:has(.card:nth-child(8))):before{display:none}
+ #app[data-count] .north .backs{--bw:min(3.7vw,2.1vh)}
+ #app .north.nw{left:26%}#app .north.ne{left:74%}
+ .nw .badge,.ne .badge{padding:.34em .53em .35em 1.35em;border-radius:0 12px 12px 0}
+ #app .north .tag{left:50%;top:calc(100% + min(6vw,3.7vh) + 4px);transform:translateX(-50%);right:auto!important;padding:.1em .55em;font-size:10px}
+ #app .badge b span{max-width:5.85em}
+ #app .west .badge b span,#app .east .badge b span{max-width:4.3em}
+ #app .west .badge,#app .east .badge{padding-inline:3px}
+ #app .west b small,#app .east b small{display:block}
+ #app .west .badge b,#app .east .badge b{flex-direction:column;gap:1px}
+ #app #message{font-size:clamp(11.5px,3.35vw,14px)}
+ .roomhead img{width:min(27.8vw,114px);height:auto}
+ #modal .roomhead{padding:9px;gap:6px}
+ .roomhead strong{font-size:min(6.6vw,32px);letter-spacing:.07em}
+ .roomhead small{font-size:11px}
+ #modal .rowPlayer .portrait{width:32px;height:32px}
+ #modal .group>.action{font-size:14px}
+ #modal .textField{font-size:14px}
+ #modal .localBtn{font-size:14px}
+ #modal .localBtn span{font-size:12px}
+ #modal .invLink input{font-size:13px}
+ #modal .group{gap:6px}
+}
+@media(max-width:375px){
+ nav{gap:4px}
+ #party,#sound,nav .tool:first-child,nav .tool[aria-label="설정"]{height:30px;font-size:13px}
+ header{padding-inline:8px}
+ #app .north{--portrait:43px;font-size:11px}
+ #app .badge b span{max-width:4.6em}
+ #app .south .badge{padding-right:9px}
+ #app .west .badge b span,#app .east .badge b span{max-width:3.9em}
+ #modal .group>.action{font-size:13px}
+}
+@media(max-height:570px) and (min-width:600px){
+ #party,#sound,nav .tool:first-child,nav .tool[aria-label="설정"]{height:29px;font-size:13px}
+ #app .backs{--bw:3.15vh}
+ #app .north .backs{--bw:3.07vh}
+ .north .tag{font-size:10px}
+ #app .north.nw{left:34%}#app .north.ne{left:66%}
+}
+@media(max-height:710px){
+ #modal .rowPlayer .portrait{width:31px;height:31px}
+ #modal .rowPlayer{padding-block:2px}
+ #modal .roomhead img{width:100px;height:100px}
+ #modal[data-screen="lobby"]{padding:15px 20px}
+ #modal[data-screen="lobby"] .head{margin-bottom:8px}
+}
+@media(min-width:721px) and (max-width:815px){
+ #moon span{display:none}
+}
