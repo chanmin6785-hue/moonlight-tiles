@@ -1,7 +1,8 @@
 const party={mode:'',raw:null,seat:0,human:0,cover:false,busy:false,down:false,info:null,
   token:'',room:null,watch:0,session:0,ip:0,pending:false};
 const defaultNames=['하루','루비','밤이','토리','모모'];
-const httpMode=/^https?:$/.test(location.protocol);
+const webEdition=document.documentElement.hasAttribute('data-static')||location.hostname.endsWith('.github.io');
+const httpMode=!webEdition&&/^https?:$/.test(location.protocol);
 const sessionKey='mt-session-2';
 function memo(store,k,v){
   try{
@@ -66,6 +67,15 @@ function home(code=''){
   if(!validName(name))name='';
   const byLink=!!code;
   const local='<button class="localBtn" data-action="mp-local">'+icon('friends')+'한 기기로 번갈아 하기 <span>2~5명　›</span></button>';
+  if(webEdition){
+    modal('같이 하기',
+      '<p>한 화면을 돌려 쓰면서 친구와 플레이할 수 있어요. 자기 차례에만 손패가 보여요.</p>'+
+      btn('mp-local','한 기기로 2~5명 플레이',true)+
+      '<section class="lanHelp"><b>각자 기기로 하려면</b><p>같은 네트워크에 연결한 Windows PC에서 <a href="https://github.com/chanmin6785-hue/moonlight-tiles/raw/refs/heads/main/downloads/MoonlightTiles-Multiplayer.zip">멀티플레이 ZIP</a>을 풀고 <b>멀티플레이 시작.cmd</b>를 실행하세요. PC에는 Node.js가 필요해요. 방을 만들어 QR 코드로 초대하세요.</p></section>'+
+      '<div class="group">'+btn('mp-copyweb','게임 링크 복사')+btn('mp-solo','혼자 하기')+'</div>',true);
+    dlg.dataset.screen='home';
+    return;
+  }
   const form='<label class="textField">닉네임<input id="nickname" maxlength="6" autocomplete="nickname" placeholder="한글·영문·숫자 1~6자" value="'+name+'"></label>'+
     (byLink?'':'<button class="action primary" data-action="mp-createForm">'+icon('friends')+'새 방 만들기</button>')+
     '<div class="sep">친구 방에 참가</div><div class="codeRow"><input id="roomCode" maxlength="6" aria-label="방 코드" autocomplete="off" autocapitalize="characters" placeholder="방 코드 6자리" value="'+code+'">'+btn('mp-join','참가하기',byLink)+'</div>';

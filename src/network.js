@@ -111,6 +111,13 @@ function partyAction(a){
     case 'go':localStart();break;
     case 'open':party.cover=false;dlg.close();tone('turn');render();break;
     case 'repeat':party.raw=Game.start(party.raw.config);localTurn();break;
+    case 'copyweb':{
+      const link=new URL('./',location.href).href;
+      Promise.resolve().then(()=>navigator.clipboard.writeText(link))
+        .then(()=>toast('게임 링크를 복사했어요.'))
+        .catch(()=>window.prompt('아래 게임 링크를 복사하세요.',link));
+      break;
+    }
     case 'solo':dlg.close();render();break;
     case 'leave':case 'exit':
       if(party.mode==='net'&&!party.room.game)command('leave');
@@ -131,6 +138,10 @@ function partyAction(a){
   return true;
 }
 async function initParty(){
+  if(webEdition&&new URLSearchParams(location.search).get('mode')==='local'){
+    localForm();
+    return;
+  }
   if(!httpMode)return;
   const code=location.hash.slice(1).toUpperCase();
   const inviteCode=/^[A-Z2-9]{6}$/.test(code)?code:'';

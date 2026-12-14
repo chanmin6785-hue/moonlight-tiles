@@ -2,13 +2,15 @@
 
 숫자와 문양을 조합해 타일을 먼저 털어내는 한국어 보드게임입니다. 혼자 AI와 겨루거나, 친구들과 한 기기를 돌려 쓰거나, 같은 네트워크에서 각자 기기로 플레이할 수 있습니다.
 
-**[실행 파일 묶음 다운로드](downloads/MoonlightTiles-Multiplayer.zip?raw=true)** · [게임 안내](게임%20안내.txt)
+**[브라우저에서 바로 플레이](https://chanmin6785-hue.github.io/moonlight-tiles/)** · [한 기기에서 2~5명 대전](https://chanmin6785-hue.github.io/moonlight-tiles/?mode=local) · [멀티플레이 ZIP 다운로드](downloads/MoonlightTiles-Multiplayer.zip?raw=true) · [게임 안내](게임%20안내.txt)
 
 ![달빛 타일 클럽의 5인 테이블](docs/preview.png)
 
 ## 바로 플레이하기
 
-ZIP 파일의 압축을 모두 풀어 주세요. 혼자 할 때는 `MoonlightTiles.html`을 브라우저로 열면 됩니다. 한 기기를 돌려 쓸 때는 화면 위쪽의 **같이 하기 → 한 기기로 번갈아 하기**를 선택하세요. 자신의 차례에만 손패를 열어 볼 수 있습니다.
+웹 링크를 열면 바로 AI와 대전할 수 있습니다. **같이 하기**에서 한 기기를 번갈아 쓰는 모드와 링크 복사 기능을 제공합니다. 각자 다른 기기로 접속하려면 아래 안내에 따라 로컬 서버를 실행하세요.
+
+인터넷 없이 실행하려면 ZIP 파일의 압축을 모두 풀고 `MoonlightTiles.html`을 브라우저로 여세요.
 
 ### 각자 기기로 플레이하기
 
@@ -36,6 +38,6 @@ ZIP 파일의 압축을 모두 풀어 주세요. 혼자 할 때는 `MoonlightTil
 Node.js 24에서 확인했습니다. 필요한 QR 코드 모듈과 라이선스는 `MoonlightServer/qr`에 포함되어 있습니다. 패키지를 따로 설치할 필요가 없습니다.
 
 - `src/`에 게임 화면과 클라이언트 코드가 있습니다. 공용 규칙은 `MoonlightServer/engine.js`, 방 관리와 통신은 `MoonlightServer/host.cjs`에서 처리합니다.
-- `node build.cjs`로 소스에서 단일 HTML을 다시 만듭니다. 저장소에 포함된 다운로드용 ZIP은 최초 업로드 시점의 실행본입니다.
+- `node build.cjs`로 단일 실행 파일 `MoonlightTiles.html`과 GitHub Pages용 `docs/index.html`을 다시 만듭니다. 다운로드용 ZIP은 별도로 갱신합니다.
 - `node tests/engine.cjs`로 조합 판정과 450라운드의 타일 배분, 코인 정산을 검사합니다.
 - `node tests/multiplayer.cjs`로 임시 로컬 서버를 열어 방 참가, 손패 분리, 차례 검증, 재접속을 확인합니다.

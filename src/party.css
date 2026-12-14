@@ -28,6 +28,7 @@ nav{gap:8px}
 .localBtn span{margin-left:auto;font-size:13px;color:#d0e6e5}
 #modal .lanHelp{margin:18px 0 12px}
 #modal .lanHelp p{font-size:14px}
+#modal .lanHelp a{color:#8dffd3;text-underline-offset:3px}
 #modal .roomhead{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#091d2d88;border-radius:15px;padding:12px 17px;border:1px solid #6c969b66}
 .roomhead span{font-size:13px;color:#bdd2d8}
 .roomhead strong{display:block;font:800 32px/1.5 "Segoe UI",sans-serif;letter-spacing:.12em;color:#ffdc85}
